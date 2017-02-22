@@ -1,0 +1,77 @@
+Third Party Apps
+=======================================================================
+
+Note: 作ったアイコンの数が150個くらいになったら、AppStore のカテゴリごとにページ分けをしようかと思います。
+
+
+## エンターテイメント
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| ツイキャス・ビュアー | Twitcasting Viewer | <img src="https://git.io/vDpsb" width="60" alt="" /> | com.sidefeed.TCViewer | 0.2~ |
+
+
+## 仕事効率化
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| 1Password | 1Password | <img src="https://git.io/vDpY6" width="60" alt="" /> | com.agilebits.onepassword-ios | 0.2~ |
+| Gmail | Gmail | <img src="https://git.io/vDp3w" width="60" alt="" /> | com.google.Gmail | 0.1~ |
+| Staccal 2 | Staccal 2 | <img src="https://git.io/vDpsy" width="60" alt="" /> | com.mobileanddesign.Staccal2 | 0.2~ |
+
+
+## 写真／ビデオ
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| B612 | B612 | <img src="https://git.io/vDpso" width="60" alt="" /> | com.linecorp.b612-large | 0.2~ |
+| Instagram | Instagram | <img src="https://git.io/vDpOv" width="60" alt="" /> | com.burbn.instagram | 0.1~ |
+| YouTube | YouTube | <img src="https://git.io/vDpsL" width="60" alt="" /> | com.google.ios.youtube | 0.1~ |
+| 病カメラ | - | <img src="https://git.io/vDpZl" width="60" alt="" /> | jp.intermix.menherachan-camera | 0.2~ |
+
+
+## ソーシャルネットワーキング
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Crowdfire | Crowdfire | <img src="https://git.io/vDpOi" width="60" alt="" /> | com.codigami.justunfollow | 0.2~ |
+| Facebook | Facebook | <img src="https://git.io/vDpOh" width="60" alt="" /> | com.facebook.Facebook | 0.1~ |
+| feather | feather | <img src="https://git.io/vDpO7" width="60" alt="" /> | com.covelline.feather | 0.2~ |
+| KakaoTalk | KakaoTalk | <img src="https://git.io/vDpsc" width="60" alt="" /> | com.iwilab.KakaoTalk | 0.2~ |
+| LINE | LINE | <img src="https://git.io/vDpZ1" width="60" alt="" /> | jp.naver.line | 0.1~ |
+| ツイキャス・ライブ | Twitcasting Live | <img src="https://git.io/vDps7" width="60" alt="" /> | com.sidefeed.MobCas | 0.2~ |
+
+
+## ニュース
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Twitter | Twitter | <img src="https://git.io/vDpYH" width="60" alt="" /> | com.atebits.Tweetie2 | 0.1~ |
+
+
+## ビジネス
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Slack | Slack | <img src="https://git.io/vDpZq" width="60" alt="" /> | com.tinyspeck.chatlyio | 0.2~ |
+
+
+## ミュージック
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| SoundCloud | SoundCloud | <img src="https://git.io/vDpZf" width="60" alt="" /> | com.soundcloud.TouchApp | 0.2~ |
+
+
+## ユーティリティ
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Chrome | Chrome | <img src="https://git.io/vDp3J" width="60" alt="" /> | com.google.chrome.ios | 0.1~ |
+
+
+## ライフスタイル
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| LINE DECO | LINE DECO | <img src="https://git.io/vDpOW" width="60" alt="" /> | com.campmobile.linedeco | 0.2~ |
