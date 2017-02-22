@@ -12,13 +12,14 @@
 
 僕にリクエストをください！
 
-* このレポジトリの (Isuues)[https://github.com/y59/yumeTwinkle.Anemone/issues] に書いてもいいし･･･
-* Twitter (@y59JP)[https://twitter.com/y59JP] に書いても構いません。
+* このレポジトリの [Isuues](https://github.com/y59/yumeTwinkle.Anemone/issues) に書いてもいいし･･･
+* Twitter [@y59JP](https://twitter.com/y59JP) にリプライを送っても構いません。
 
 ただし、
 
 * 当該アプリの人気度やカテゴリを見て作るかどうかを決めます。
 * 場合によっては、アイコンを作ることができませんのでご了承ください。
+* リクエストから実際の作業に入るまでかなり時間がかかることもあります。
 
 
 ## カテゴリごと
