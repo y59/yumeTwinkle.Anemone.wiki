@@ -16,6 +16,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
 | 1Password | 1Password | <img src="https://git.io/vDpY6" width="60" alt="" /> | com.agilebits.onepassword-ios | 0.2~ |
+| Coda | Coda | <img src="https://git.io/vDjx8" width="60" alt="" /> | com.panic.DietCoda | 0.3~ |
 | Gmail | Gmail | <img src="https://git.io/vDp3w" width="60" alt="" /> | com.google.Gmail | 0.1~ |
 | Staccal 2 | Staccal 2 | <img src="https://git.io/vDpsy" width="60" alt="" /> | com.mobileanddesign.Staccal2 | 0.2~ |
 
@@ -39,6 +40,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | feather | feather | <img src="https://git.io/vDpO7" width="60" alt="" /> | com.covelline.feather | 0.2~ |
 | KakaoTalk | KakaoTalk | <img src="https://git.io/vDpsc" width="60" alt="" /> | com.iwilab.KakaoTalk | 0.2~ |
 | LINE | LINE | <img src="https://git.io/vDpZ1" width="60" alt="" /> | jp.naver.line | 0.1~ |
+| Skype | Skype | <img src="https://git.io/vDjx0" width="60" alt="" /> | com.skype.skype | 0.1~ |
 | ツイキャス・ライブ | Twitcasting Live | <img src="https://git.io/vDps7" width="60" alt="" /> | com.sidefeed.MobCas | 0.2~ |
 
 
@@ -78,6 +80,9 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
 | Chrome | Chrome | <img src="https://git.io/vDp3J" width="60" alt="" /> | com.google.chrome.ios | 0.1~ |
+| Simeji | Simeji | <img src="https://git.io/vDjx6" width="60" alt="" /> | com.baidujp.Simeji | 0.3~ |
+| Simeji Pro | Simeji Pro | <img src="https://git.io/vDjxH" width="60" alt="" /> | com.baidujp.SimejiPro | 0.3~ |
+| 捨てメアド | Instant Email Address | <img src="https://git.io/vDjx7" width="60" alt="" /> | kukulive.mailnow | 0.3~ |
 
 
 ## ライフスタイル
