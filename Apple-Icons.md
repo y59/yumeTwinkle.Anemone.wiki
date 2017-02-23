@@ -18,3 +18,4 @@ Apple Icons
 | メール | Mail | <img src="https://git.io/vDpqD" width="60" alt="" /> | com.apple.mobilemail | 0.1~ |
 | メモ | Notes | <img src="https://git.io/vDpqx" width="60" alt="" /> | com.apple.mobilenotes | 0.2~ |
 | リマインダー | Reminders | <img src="https://git.io/vDpYe" width="60" alt="" /> | com.apple.reminders | 0.2~ |
+| 連絡先 | Contacts | <img src="https://git.io/vDjxu" width="60" alt="" /> | com.apple.MobileAddressBook | 0.3~ |
