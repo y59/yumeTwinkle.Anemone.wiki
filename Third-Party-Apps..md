@@ -8,7 +8,15 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
+| Twitch | Twitch | <img src="https://git.io/vyfr1" width="60" alt="" /> | tv.twitch | 0.3.1~ |
 | ツイキャス・ビュアー | Twitcasting Viewer | <img src="https://git.io/vDpsb" width="60" alt="" /> | com.sidefeed.TCViewer | 0.2~ |
+
+
+## ゲーム
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Pokémon GO | Pokémon GO | <img src="https://git.io/vyfrt" width="60" alt="" /> | com.nianticlabs.pokemongo | 0.3.1~ |
 
 
 ## 仕事効率化
@@ -26,9 +34,17 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
 | B612 | B612 | <img src="https://git.io/vDpso" width="60" alt="" /> | com.linecorp.b612-large | 0.2~ |
+| Google フォト | Google Photos | <img src="https://git.io/vyfrD" width="60" alt="" /> | com.google.photos | 0.3.1~ |
 | Instagram | Instagram | <img src="https://git.io/vDpOv" width="60" alt="" /> | com.burbn.instagram | 0.1~ |
 | YouTube | YouTube | <img src="https://git.io/vDpsL" width="60" alt="" /> | com.google.ios.youtube | 0.1~ |
 | 病カメラ | - | <img src="https://git.io/vDpZl" width="60" alt="" /> | jp.intermix.menherachan-camera | 0.2~ |
+
+
+## ショッピング
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| メルカリ | Mercari | <img src="https://git.io/vyfr8" width="60" alt="" /> | com.kouzoh.ios.mercari | 0.3.1~ |
 
 
 ## ソーシャルネットワーキング
@@ -36,6 +52,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
 | Crowdfire | Crowdfire | <img src="https://git.io/vDpOi" width="60" alt="" /> | com.codigami.justunfollow | 0.2~ |
+| Discord | Discord | <img src="https://git.io/vyfro" width="60" alt="" /> | com.hammerandchisel.discord | 0.3.1~ |
 | Facebook | Facebook | <img src="https://git.io/vDpOh" width="60" alt="" /> | com.facebook.Facebook | 0.1~ |
 | feather | feather | <img src="https://git.io/vDpO7" width="60" alt="" /> | com.covelline.feather | 0.2~ |
 | KakaoTalk | KakaoTalk | <img src="https://git.io/vDpsc" width="60" alt="" /> | com.iwilab.KakaoTalk | 0.2~ |
@@ -58,6 +75,14 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | Slack | Slack | <img src="https://git.io/vDpZq" width="60" alt="" /> | com.tinyspeck.chatlyio | 0.2~ |
 
 
+## ファイナンス
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| Zaim | Zaim | <img src="https://git.io/vyfrW" width="60" alt="" /> | com.unicco.zaim.ZaimForIPhone | 0.3.1~ |
+| 家計簿マネーフォワード | Money Forward | <img src="https://git.io/vyfrm" width="60" alt="" /> | com.moneyforward.moneyfwd | 0.3.1~ |
+
+
 ## ヘルスケア／フィットネス
 
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
@@ -72,6 +97,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
+| Google Play Music | Google Play Music | <img src="https://git.io/vyfr7" width="60" alt="" /> | com.google.PlayMusic | 0.3.1~ |
 | SoundCloud | SoundCloud | <img src="https://git.io/vDpZf" width="60" alt="" /> | com.soundcloud.TouchApp | 0.2~ |
 
 
