@@ -8,8 +8,17 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
+| radiko.jp | - | <img src="https://git.io/vyTpo" width="60" alt="" /> | jp.radiko.application | 0.3.2~ |
 | Twitch | Twitch | <img src="https://git.io/vyfr1" width="60" alt="" /> | tv.twitch | 0.3.1~ |
 | ツイキャス・ビュアー | Twitcasting Viewer | <img src="https://git.io/vDpsb" width="60" alt="" /> | com.sidefeed.TCViewer | 0.2~ |
+
+
+## カタログ
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| LOCARI(ロカリ) | LOCARI | <img src="https://git.io/vyTxN" width="60" alt="" /> | com.wondershake.timesale | 0.3.2~ |
+| UNIQLOアプリ | - | <img src="https://git.io/vyTpz" width="60" alt="" /> | com.uniqlo.catalogue | 0.3.2~ |
 
 
 ## ゲーム
@@ -25,6 +34,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 |:--|:--|:-:|:--|:--|
 | 1Password | 1Password | <img src="https://git.io/vDpY6" width="60" alt="" /> | com.agilebits.onepassword-ios | 0.2~ |
 | Coda | Coda | <img src="https://git.io/vDjx8" width="60" alt="" /> | com.panic.DietCoda | 0.3~ |
+| Dropbox | Dropbox | <img src="https://git.io/vyTpb" width="60" alt="" /> | com.getdropbox.Dropbox | 0.3.2~ |
 | Gmail | Gmail | <img src="https://git.io/vDp3w" width="60" alt="" /> | com.google.Gmail | 0.1~ |
 | Staccal 2 | Staccal 2 | <img src="https://git.io/vDpsy" width="60" alt="" /> | com.mobileanddesign.Staccal2 | 0.2~ |
 
@@ -36,6 +46,7 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | B612 | B612 | <img src="https://git.io/vDpso" width="60" alt="" /> | com.linecorp.b612-large | 0.2~ |
 | Google フォト | Google Photos | <img src="https://git.io/vyfrD" width="60" alt="" /> | com.google.photos | 0.3.1~ |
 | Instagram | Instagram | <img src="https://git.io/vDpOv" width="60" alt="" /> | com.burbn.instagram | 0.1~ |
+| SNOW | SNOW | <img src="https://git.io/vyTpN" width="60" alt="" /> | com.campmobile.snow | 0.3.2~ |
 | YouTube | YouTube | <img src="https://git.io/vDpsL" width="60" alt="" /> | com.google.ios.youtube | 0.1~ |
 | 病カメラ | - | <img src="https://git.io/vDpZl" width="60" alt="" /> | jp.intermix.menherachan-camera | 0.2~ |
 
@@ -57,8 +68,18 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | feather | feather | <img src="https://git.io/vDpO7" width="60" alt="" /> | com.covelline.feather | 0.2~ |
 | KakaoTalk | KakaoTalk | <img src="https://git.io/vDpsc" width="60" alt="" /> | com.iwilab.KakaoTalk | 0.2~ |
 | LINE | LINE | <img src="https://git.io/vDpZ1" width="60" alt="" /> | jp.naver.line | 0.1~ |
+| LINE Q | LINE Q | <img src="https://git.io/vyThk" width="60" alt="" /> | jp.naver.lineqna | 0.3.2~ |
+| Pixiv | Pixiv | <img src="https://git.io/vyThv" width="60" alt="" /> | net.pxv.iphone | 0.3.2~ |
 | Skype | Skype | <img src="https://git.io/vDjx0" width="60" alt="" /> | com.skype.skype | 0.1~ |
+| Tumblr | Tumblr | <img src="https://git.io/vyTph" width="60" alt="" /> | com.tumblr.tumblr | 0.3.2~ |
 | ツイキャス・ライブ | Twitcasting Live | <img src="https://git.io/vDps7" width="60" alt="" /> | com.sidefeed.MobCas | 0.2~ |
+
+
+## ナビゲーション
+
+| App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
+|:--|:--|:-:|:--|:--|
+| JR東日本アプリ | JR-EAST Train Info | <img src="https://git.io/vyTp8" width="60" alt="" /> | jp.co.jreast.jreastapp | 0.3.2~ |
 
 
 ## ニュース
@@ -116,3 +137,5 @@ Note: 作ったアイコンの数が150個くらいになったら、AppStore �
 | App Name<br />(日本語) | App Name<br />(English) | Icon | Bundle ID | Ver. |
 |:--|:--|:-:|:--|:--|
 | LINE DECO | LINE DECO | <img src="https://git.io/vDpOW" width="60" alt="" /> | com.campmobile.linedeco | 0.2~ |
+| LOFTアプリ | - | <img src="https://git.io/vyTpv" width="60" alt="" /> | jp.co.loft.fan-app | 0.3.2~ |
+| ジーユー | - | <img src="https://git.io/vyTpE" width="60" alt="" /> | com.gu-japan.osharemaker | 0.3.2~ |
