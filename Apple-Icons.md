@@ -7,6 +7,7 @@ Apple Icons
 | FaceTime | FaceTime | <img src="https://git.io/vDjAh" width="60" alt="" /> | com.apple.facetime | 0.3~ |
 | iTunes Store | iTunes Store | <img src="https://git.io/vDpmH" width="60" alt="" /> | com.apple.MobileStore | 0.1~ |
 | Safari | Safari | <img src="https://git.io/vDpmU" width="60" alt="" /> | com.apple.mobilesafari | 0.1~ |
+| TestFlight | TestFlight | <img src="https://git.io/vyTx8" width="60" alt="" /> | com.apple.TestFlight | 0.4~ |
 | 音楽 | Music | <img src="https://git.io/vDjxm" width="60" alt="" /> | com.apple.Music | 0.3~ |
 | カメラ | Camera | <img src="https://git.io/vDpqz" width="60" alt="" /> | com.apple.camera | 0.1~ |
 | 写真 | Photos | <img src="https://git.io/vDpmu" width="60" alt="" /> | com.apple.mobileslideshow | 0.2~ |
